@@ -4,7 +4,7 @@ Tags: bulk edit, stock management, inventory, low stock, woocommerce
 Requires at least: 5.0
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 1.1.9
+Stable tag: 1.1.10
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -73,6 +73,9 @@ Not in the free version. A stock adjustment log is planned for the Pro version.
 3. Category filter and search.
 
 == Changelog ==
+
+= 1.1.10 =
+* Fix: a plugin that was just updated no longer keeps showing an update notice for the version it already runs (jhwpl 2.2).
 
 = 1.1.9 =
 * The empty state has a way out. "No products match your filters" now offers a Clear filters button — but only when a filter is actually set, so it never appears as an action with no effect.
